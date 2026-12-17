@@ -1,35 +1,36 @@
 # Grafê Filmes — vídeo de apresentação do canal (YouTube, ~1min)
 
 Apresentador: Pr. Willians Corel, falando para a câmera.
-Formato: 16:9, 1920x1080. Fala calma e acolhedora (~150 palavras ≈ 60s).
+Formato: 16:9, 1920x1080. Fala calma e acolhedora (~145 palavras ≈ 60s).
+Vídeo atemporal: apresenta o canal como um todo, sem citar um filme ou data específica, para continuar valendo com os próximos conteúdos.
 
 ## Roteiro com inserções
 
 | Tempo | Fala (Pr. Willians) | Legenda personalizada | Cena do filme / B-roll |
 |---|---|---|---|
-| 0–5s | "Olá! Eu sou o pastor Willians Corel, e este é o canal da Grafê Filmes." | Nome + cargo no lower third: **Pr. Willians Corel** | — (só ele, plano médio) |
-| 5–13s | "Grafê é uma palavra grega que significa *Escritura*. E é exatamente daí que vêm as histórias que vamos contar aqui." | **Grafê (γραφή) = Escritura** | Logo Grafê Filmes com o livro aberto |
-| 13–27s | "Este é um canal de filmes sobre a vida de Jesus, fiéis ao que os Evangelhos contam: o nascimento, os milagres, as parábolas, a cruz e a ressurreição." | Palavras surgindo no ritmo da fala: **Nascimento · Milagres · Parábolas · Cruz · Ressurreição** | Cenas curtas do filme, uma por palavra (anjos, manjedoura, céu estrelado) |
-| 27–35s | "Tudo feito com cuidado, numa linguagem bonita e acessível, pra ser assistido em família, das crianças aos avós." | **Para toda a família** | Família assistindo / pastores olhando o céu |
-| 35–46s | "E nós vamos começar pelo começo. No dia 25 de dezembro, às 10 horas da manhã, estreia aqui o nosso primeiro filme: *O Nascimento de Jesus*." | **O Nascimento de Jesus — Estreia 25/12, às 10h** | Trecho mais forte do filme (anjo no céu) + arte da capa |
-| 46–53s | "Quero te convidar a assistir com a sua família, com a sua igreja, e a compartilhar com quem precisa conhecer essa história." | **Assista · Compartilhe** | Volta para o pastor, plano mais fechado |
-| 53–60s | "Inscreva-se no canal e ative o sininho pra não perder nenhum filme. Nos vemos no dia 25. Deus abençoe você!" | Botão **Inscreva-se** + sino animado | Fecho: logo Grafê Filmes no céu estrelado |
+| 0–5s | "Olá! Eu sou o pastor Willians Corel, e este é o canal da Grafê Filmes." | Nome no lower third: **Pr. Willians Corel** | — (só ele, plano médio) |
+| 5–13s | "Grafê é uma palavra grega que significa *Escritura*. E é exatamente daí que vêm as histórias que você vai encontrar aqui." | **Grafê (γραφή) = Escritura** | Logo Grafê Filmes com o livro aberto |
+| 13–26s | "Este é um canal de filmes sobre a vida de Jesus, fiéis ao que os Evangelhos contam: o nascimento, os milagres, as parábolas, a cruz e a ressurreição." | Palavras surgindo no ritmo da fala: **Nascimento · Milagres · Parábolas · Cruz · Ressurreição** | Cenas curtas dos filmes, uma por palavra (use o que já existir; o resto pode ser arte do canal) |
+| 26–34s | "Tudo feito com cuidado, numa linguagem bonita e acessível, pra ser assistido em família, das crianças aos avós." | **Para toda a família** | Cena acolhedora de algum filme |
+| 34–44s | "Cada filme é uma oportunidade de conhecer Jesus de perto, de ver as Escrituras ganharem vida e de levar essa mensagem pra dentro da sua casa." | **As Escrituras ganhando vida** | Montagem rápida com trechos de vários filmes do canal |
+| 44–52s | "Assista com a sua família, com a sua igreja, e compartilhe com quem precisa conhecer essa história." | **Assista · Compartilhe** | Volta para o pastor, plano mais fechado |
+| 52–60s | "Inscreva-se no canal e ative o sininho pra acompanhar cada novo filme. Deus abençoe você!" | Botão **Inscreva-se** + sino animado | Fecho: logo Grafê Filmes no céu estrelado |
 
 ## Fala corrida (para teleprompter)
 
 Olá! Eu sou o pastor Willians Corel, e este é o canal da Grafê Filmes.
 
-Grafê é uma palavra grega que significa Escritura. E é exatamente daí que vêm as histórias que vamos contar aqui.
+Grafê é uma palavra grega que significa Escritura. E é exatamente daí que vêm as histórias que você vai encontrar aqui.
 
 Este é um canal de filmes sobre a vida de Jesus, fiéis ao que os Evangelhos contam: o nascimento, os milagres, as parábolas, a cruz e a ressurreição.
 
 Tudo feito com cuidado, numa linguagem bonita e acessível, pra ser assistido em família, das crianças aos avós.
 
-E nós vamos começar pelo começo. No dia 25 de dezembro, às 10 horas da manhã, estreia aqui o nosso primeiro filme: O Nascimento de Jesus.
+Cada filme é uma oportunidade de conhecer Jesus de perto, de ver as Escrituras ganharem vida e de levar essa mensagem pra dentro da sua casa.
 
-Quero te convidar a assistir com a sua família, com a sua igreja, e a compartilhar com quem precisa conhecer essa história.
+Assista com a sua família, com a sua igreja, e compartilhe com quem precisa conhecer essa história.
 
-Inscreva-se no canal e ative o sininho pra não perder nenhum filme. Nos vemos no dia 25. Deus abençoe você!
+Inscreva-se no canal e ative o sininho pra acompanhar cada novo filme. Deus abençoe você!
 
 ## Dicas de gravação
 
@@ -42,4 +43,4 @@ Inscreva-se no canal e ative o sininho pra não perder nenhum filme. Nos vemos n
 ## A confirmar
 
 - "Grafê = Escritura" (γραφή, em grego): confirme se é essa a origem do nome que vocês querem contar.
-- A lista de temas (milagres, parábolas, cruz, ressurreição) supõe que os próximos filmes seguem a vida de Jesus em ordem. Ajuste se o plano for outro.
+- A lista de temas (milagres, parábolas, cruz, ressurreição) supõe que os filmes do canal vão cobrir a vida de Jesus. Ajuste se o plano for outro.
