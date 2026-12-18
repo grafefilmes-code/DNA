@@ -42,5 +42,5 @@ Inscreva-se no canal e ative o sininho pra acompanhar cada novo filme. Deus aben
 
 ## A confirmar
 
-- "Grafê = Escritura" (γραφή, em grego): confirme se é essa a origem do nome que vocês querem contar.
+- ✅ "Grafê = Escritura" (γραφή, em grego): origem do nome confirmada.
 - A lista de temas (milagres, parábolas, cruz, ressurreição) supõe que os filmes do canal vão cobrir a vida de Jesus. Ajuste se o plano for outro.
