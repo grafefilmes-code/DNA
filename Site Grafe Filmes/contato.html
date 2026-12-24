@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Contato | Grafê Filmes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Fale com a Grafê Filmes por e-mail ou pelo Instagram.">
+<meta name="theme-color" content="#0c2143">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Contato | Grafê Filmes">
+<meta property="og:description" content="Fale com a Grafê Filmes por e-mail ou pelo Instagram.">
+<meta property="og:image" content="img/compartilhar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/gentium-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="com-imagem">
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header id="topo">
+  <a href="index.html" class="marca-topo"><img src="img/logo.svg" width="880" height="430" alt="Grafê Filmes, página inicial"></a>
+  <button id="abrir-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Páginas do site"><ul><li><a href="index.html">Início</a></li><li><a href="filmes.html">Filmes</a></li><li><a href="proximos-filmes.html">Próximos filmes</a></li><li><a href="quem-faz.html">Quem faz</a></li><li><a href="contato.html" aria-current="page">Contato</a></li></ul></nav>
+</header>
+
+<main id="conteudo">
+<section id="contato">
+    <img class="fundo" src="img/belem.jpg" width="1600" height="900" fetchpriority="high" alt="Belém ao anoitecer, com luzes acesas nas casas.">
+    <div class="conteudo">
+      <h1>Fale com a gente</h1>
+      <p class="grande">Perguntas, ideias ou vontade de conversar sobre os filmes: pode escrever.</p>
+      <ul class="canais">
+        <li><span>E-mail</span><a href="mailto:grafefilmes@gmail.com">grafefilmes@gmail.com</a><button type="button" id="copiar" class="botao vazado pequeno">Copiar</button></li>
+        <li><span>Instagram</span><a href="https://www.instagram.com/grafefilmes/">@grafefilmes</a></li>
+        <li><span>YouTube</span><a href="https://www.youtube.com/@grafefilmes">Canal Grafê Filmes</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="conteudo">
+    <p>Grafê Filmes, 2026. Realização: Instituto Grafê.</p>
+    <p><a href="https://www.youtube.com/@grafefilmes">YouTube</a> <a href="https://www.instagram.com/grafefilmes/">Instagram</a> <a href="contato.html">Contato</a></p>
+  </div>
+</footer>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/SplitText.min.js"></script>
+<script src="js/vendor/DrawSVGPlugin.min.js"></script>
+<script type="module" src="js/site.js"></script>
+</body>
+</html>

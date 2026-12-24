@@ -1,0 +1,13 @@
+/* Planeta: fica parado atrás; as seções transparentes são as janelas por onde ele aparece */
+#ceu{position:fixed;inset:0;height:100lvh;z-index:0;overflow:hidden}
+#mundo{width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
+#mundo.puxando{cursor:grabbing}
+#mundo.lugar{cursor:pointer}
+#placas button{position:absolute;left:0;top:0;padding:5px 12px;border:0;border-radius:8px;background:var(--funda);color:var(--anjo);font-size:15px;line-height:1.4;white-space:nowrap;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,background-color .2s}
+#placas button::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:14px;margin-left:-1px;background:var(--maria)}
+#placas button.ve{opacity:1;visibility:visible}
+@media(hover:hover){#placas button:hover{background:var(--lamparina);color:var(--funda)}}
+.sem-3d #ceu{background:url(../img/estrela.jpg) center/cover}
+.sem-3d #ceu::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,33,67,.7),rgba(12,33,67,0) 70%)}
+.sem-3d #mundo,.sem-3d #placas{display:none}
+
