@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Filmes | Grafê Filmes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Os filmes de animação da Grafê Filmes sobre a vida de Jesus.">
+<meta name="theme-color" content="#0c2143">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Filmes | Grafê Filmes">
+<meta property="og:description" content="Os filmes de animação da Grafê Filmes sobre a vida de Jesus.">
+<meta property="og:image" content="img/compartilhar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/gentium-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header id="topo">
+  <a href="index.html" class="marca-topo"><img src="img/logo.svg" width="880" height="430" alt="Grafê Filmes, página inicial"></a>
+  <button id="abrir-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Páginas do site"><ul><li><a href="index.html">Início</a></li><li><a href="filmes.html" aria-current="page">Filmes</a></li><li><a href="proximos-filmes.html">Próximos filmes</a></li><li><a href="quem-faz.html">Quem faz</a></li><li><a href="contato.html">Contato</a></li></ul></nav>
+</header>
+
+<main id="conteudo">
+<section class="abre faixa">
+    <div class="conteudo">
+      <h1>Filmes</h1>
+      <p class="grande">Cada filme conta uma parte da vida de Jesus e tem a sua página.</p>
+      <a class="filme" href="o-nascimento-de-jesus.html">
+        <img src="img/manjedoura.jpg" width="1600" height="900" alt="">
+        <span class="sobre">
+          <span class="estado antes">Estreia em 25 de dezembro, às 10h</span><span class="estado depois">Já está no YouTube</span>
+          <strong>O Nascimento de Jesus</strong>
+          <span>A história do Natal, da visita do anjo a Maria até a volta para Nazaré. Cerca de 18 minutos.</span>
+          <span class="ir">Abrir a página do filme</span>
+        </span>
+      </a>
+      <a class="filme em-breve" href="proximos-filmes.html">
+        <span class="sobre">
+          <span class="estado">Próximo filme</span>
+          <strong>Jesus aos 12 anos</strong>
+          <span class="ir">Ver os próximos filmes</span>
+        </span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="conteudo">
+    <p>Grafê Filmes, 2026. Realização: Instituto Grafê.</p>
+    <p><a href="https://www.youtube.com/@grafefilmes">YouTube</a> <a href="https://www.instagram.com/grafefilmes/">Instagram</a> <a href="contato.html">Contato</a></p>
+  </div>
+</footer>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/SplitText.min.js"></script>
+<script src="js/vendor/DrawSVGPlugin.min.js"></script>
+<script type="module" src="js/site.js"></script>
+</body>
+</html>
